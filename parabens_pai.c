@@ -101,5 +101,15 @@ int main() {
     escrever_devagar("       FELIZ ANIVERSÁRIO!      \n\n", 80);
     printf(RESET);
 
+    // 6. Pausa antes de fechar a janela
+    printf(CIANO);
+    #ifdef _WIN32
+    system("pause");
+    #else
+    printf("Pressione Enter para sair...");
+    getchar();
+    #endif
+    printf(RESET);
+
     return 0;
 }
